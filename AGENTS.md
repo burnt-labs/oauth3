@@ -20,3 +20,9 @@
 - `.github/workflows/docker-build.yml` builds and publishes the image; it is
   not a deploy path. Deploys take its promoted digest as `image-digest`, and
   `docker-compose.phala.yml` references the app image only as `${APP_IMAGE}`.
+
+## Learned rules
+
+<!-- tribunal:learned-rules:start -->
+- Use `runs-on: ubicloud-standard-4` rather than `ubuntu-latest` for repository-local Linux CI jobs.
+<!-- tribunal:learned-rules:end -->
