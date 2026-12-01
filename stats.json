@@ -15,8 +15,6 @@
     "held": 2,
     "held_by_stage": {
       "no_scenario": 0,
-      "outside_diff": 0,
-      "pre_existing": 0,
       "scanner_dismissed": 2,
       "unreachable": 0
     },
@@ -31,7 +29,9 @@
     "outcomes": {
       "posted": 2
     },
+    "outside_diff": 0,
     "posted": 0,
+    "pre_existing": 0,
     "raised": 2,
     "refuted": 0,
     "reviews": 2,
@@ -45,6 +45,6 @@
     "tokens_per_posted_finding": null,
     "window_days": 30
   },
-  "generated_at": "2026-11-30T02:29:26+00:00",
+  "generated_at": "2026-12-01T02:38:15+00:00",
   "users": {}
 }
