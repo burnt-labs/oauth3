@@ -3,19 +3,12 @@
   "events": 0,
   "funnel": {
     "already_posted": 0,
-    "by_severity": {
-      "held": {
-        "low": 2
-      },
-      "raised": {
-        "low": 2
-      }
-    },
-    "duration_s": 94.1,
-    "held": 2,
+    "by_severity": {},
+    "duration_s": 34.7,
+    "held": 0,
     "held_by_stage": {
       "no_scenario": 0,
-      "scanner_dismissed": 2,
+      "scanner_dismissed": 0,
       "unreachable": 0
     },
     "killed": 0,
@@ -27,24 +20,24 @@
       "unruled": 0
     },
     "outcomes": {
-      "posted": 2
+      "posted": 1
     },
     "outside_diff": 0,
     "posted": 0,
     "pre_existing": 0,
-    "raised": 2,
+    "raised": 0,
     "refuted": 0,
-    "reviews": 2,
+    "reviews": 1,
     "tokens": {
-      "billed_input": 60504,
-      "cache_read": 8320,
+      "billed_input": 25308,
+      "cache_read": 2432,
       "cache_write": 0,
-      "input": 60504,
-      "output": 1419
+      "input": 25308,
+      "output": 284
     },
     "tokens_per_posted_finding": null,
     "window_days": 30
   },
-  "generated_at": "2026-12-29T02:48:12+00:00",
+  "generated_at": "2026-12-30T02:35:14+00:00",
   "users": {}
 }
